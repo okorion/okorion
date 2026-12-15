@@ -5,7 +5,7 @@
     "height": 760
   },
   "scripts": [
-    "/assets/index-vCzcbSzp.js"
+    "/assets/index-D5IffpyY.js"
   ],
   "typography": {
     "family": "Pretendard Variable",
@@ -18,7 +18,7 @@
       }
     ]
   },
-  "htmlSha256": "4b6a80e64b8f259628b34e101db6deb437ae5d653d1d03417501acb97386726f",
+  "htmlSha256": "8977f9210653cef1033b0fdce1a7e399120c15101b81365acf817a71446813b9",
   "presentation": {
     "hiddenSelectors": [
       ".hero__summary",
@@ -34,5 +34,5 @@
   },
   "mobileSha256": "8137bd0abe6acfba61fcbb7ff27fefdb461a8e7afeedf93a82b5d4531b476c0a",
   "mobileDarkSha256": "ddd6014f417a4e96d40af10b36c6fd49a23f39a9556edd6a038bc4173a9acbae",
-  "renderedAt": "2026-11-30T23:20:26.280Z"
+  "renderedAt": "2026-12-15T07:56:12.281Z"
 }
